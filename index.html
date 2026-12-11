@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kalema Rayan Mawanda | Official Profile</title>
-  <meta name="description" content="Official profile and photos of Kalema Rayan Mawanda — Bachelor of Business Computing (BBC) student at MUBS, Kennedy Secondary School & Gombe SS alumnus, and software developer." />
+  <meta name="description" content="Official profile and photos of Kalema Rayan Mawanda — Bachelor of Business Computing (BBC) student at MUBS, Kennedy Secondary School &amp; Gombe SS alumnus, and software developer." />
   <meta name="keywords" content="Kalema Rayan Mawanda, Kalema Rayan, Kalema Rayan photos, MUBS, Kennedy Secondary School, Gombe Secondary School, Stream of Life Choir, KHLAEMAR RAYAN VPN" />
   <meta name="robots" content="index, follow" />
 
   <!-- Open Graph for link previews on WhatsApp, X, and Facebook -->
   <meta property="og:title" content="Kalema Rayan Mawanda — Official Profile" />
-  <meta property="og:description" content="Bachelor of Business Computing student at MUBS, Kennedy SS & Gombe SS alumnus, and creator of KHLAEMAR RAYAN VPN." />
+  <meta property="og:description" content="Bachelor of Business Computing student at MUBS, Kennedy SS &amp; Gombe SS alumnus, and creator of KHLAEMAR RAYAN VPN." />
   <meta property="og:type" content="profile" />
   <meta property="og:image" content="https://kalema-rayan-mawanda.github.io/kalema%20rayan%204.jpg" />
 
@@ -59,7 +59,7 @@
       },
       {
         "@type": "Person",
-        "name": "Kalema Eria"
+        "name": "Kalema Eriya"
       }
     ],
     "sibling": [
@@ -68,12 +68,15 @@
       { "@type": "Person", "name": "Kisekka Shafik" },
       { "@type": "Person", "name": "Nassolo Shatra" },
       { "@type": "Person", "name": "Kimbugwe Faiswal" },
-      { "@type": "Person", "name": "Nansamba Shanita" },
-      { "@type": "Person", "name": "Kimbugwe Shadya" },
-      { "@type": "Person", "name": "Zalwango Sharuwa" },
-      { "@type": "Person", "name": "Nantale Shamira" }
-      { "@type": "Person", "name": "Nabadda Sherinah" }
-    ],
+      { "@type": "Person", "name": "Nansamba Shanitah" },
+      { "@type": "Person", "name": "Kimbugwe Shadia" },
+      { "@type": "Person", "name": "Zalwango Sharuwah" },
+      { "@type": "Person", "name": "Nantale Shamira" },
+      { "@type": "Person", "name": "Nabadda Sherinah" },
+      { "@type": "Person", "name": "Nakalema Nazifah" },
+      { "@type": "Person", "name": "Nakayemba Nabiira" },
+      { "@type": "Person", "name": "Nakimera Mariam" },
+      { "@type": "Person", "name": "Nalwadda Shakirah" }
     ],
     "memberOf": {
       "@type": "MusicGroup",
@@ -85,75 +88,197 @@
 
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
+      --bg: #090d16;
+      --surface: #111827;
+      --surface-alt: #1a2234;
+      --border: #263147;
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #13203b 0%, var(--bg) 55%);
       color: var(--text);
-      line-height: 1.6;
-      padding: 2rem 1rem;
+      line-height: 1.65;
+      padding: 1.5rem 1rem 3rem;
+      min-height: 100vh;
     }
-    .container { max-width: 720px; margin: 0 auto; }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Hero Header */
     header {
+      position: relative;
       text-align: center;
-      padding: 2rem 1.5rem;
-      background: var(--card);
-      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
       margin-bottom: 1.5rem;
-      border: 1px solid #334155;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
     }
+
+    .cover-banner {
+      height: 110px;
+      background: linear-gradient(135deg, #0284c7, #1d4ed8, #0f172a);
+    }
+
+    .profile-body {
+      padding: 0 1.5rem 2rem;
+      margin-top: -68px;
+    }
+
     .avatar {
-      width: 132px;
-      height: 132px;
+      width: 136px;
+      height: 136px;
       border-radius: 50%;
       object-fit: cover;
-      object-position: top;
-      border: 3px solid var(--accent);
+      object-position: center 15%;
+      border: 4px solid var(--surface);
+      outline: 3px solid var(--accent);
+      background: #0f172a;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.98rem;
       margin-bottom: 1rem;
     }
-    h1 { font-size: 1.9rem; margin-bottom: 0.4rem; }
-    .subtitle { color: var(--accent); font-weight: 500; }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .badge {
+      background: var(--accent-soft);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    /* Content Cards */
     section {
-      background: var(--card);
-      padding: 1.5rem;
-      border-radius: 14px;
-      margin-bottom: 1.25rem;
-      border: 1px solid #334155;
+      background: var(--surface);
+      padding: 1.6rem;
+      border-radius: 20px;
+      margin-bottom: 1.4rem;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
     }
+
     h2 {
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       color: var(--accent);
-      margin-bottom: 0.9rem;
+      margin-bottom: 1.1rem;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.08em;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
     }
-    ul { padding-left: 1.2rem; }
-    li { margin-bottom: 0.5rem; color: #e2e8f0; }
-    strong { color: #ffffff; }
-    .gallery {
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .info-list {
+      list-style: none;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 0.85rem;
     }
-    .gallery figure {
-      background: #0f172a;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid #334155;
+
+    .info-list li {
+      background: var(--surface-alt);
+      padding: 0.9rem 1.1rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      color: #e2e8f0;
+      font-size: 0.95rem;
     }
+
+    strong {
+      color: #ffffff;
+    }
+
+    /* Sibling Pills */
+    .sibling-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.55rem;
+    }
+
+    .sibling-tag {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      padding: 0.28rem 0.7rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+    }
+
+    /* Full-Fit Photo Gallery (No Cropping) */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      align-items: start;
+    }
+
+    @media (max-width: 540px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .gallery figure {
+      background: #090d16;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      padding: 0.4rem;
+    }
+
     .gallery img {
       width: 100%;
-      height: 230px;
-      object-fit: cover;
-      object-position: top;
+      height: auto;
+      max-height: 480px;
+      object-fit: contain;
+      border-radius: 10px;
       display: block;
+      margin: 0 auto;
     }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -165,47 +290,94 @@
 <body>
   <main class="container">
     <header>
-      <img
-        src="kalema rayan 4.jpg"
-        alt="Kalema Rayan Mawanda official portrait"
-        class="avatar"
-      />
-      <h1>Kalema Rayan Mawanda</h1>
-      <p class="subtitle">Bachelor of Business Computing (BBC) &bull; MUBS</p>
+      <div class="cover-banner"></div>
+      <div class="profile-body">
+        <img
+          src="kalema rayan 4.jpg"
+          alt="Kalema Rayan Mawanda official portrait"
+          class="avatar"
+        />
+        <h1>Kalema Rayan Mawanda</h1>
+        <p class="subtitle">Bachelor of Business Computing (BBC) &bull; MUBS</p>
+        <div class="badges">
+          <span class="badge">MUBS Student</span>
+          <span class="badge">Software Developer</span>
+          <span class="badge">Stream of Life Choir Alumnus</span>
+        </div>
+      </div>
     </header>
 
     <section>
       <h2>Education</h2>
-      <ul>
-        <li><strong>Makerere University Business School (MUBS):</strong> Pursuing a Bachelor of Business Computing (BBC).</li>
-        <li><strong>Kennedy Secondary School:</strong> Completed A-Level (Form Six) studies, where he was a member of the <strong>Stream of Life Choir</strong>.</li>
-        <li><strong>Gombe Secondary School:</strong> Completed O-Level studies (2017–2020).</li>
+      <ul class="info-list">
+        <li>
+          <strong>Makerere University Business School (MUBS)</strong><br />
+          Pursuing a Bachelor of Business Computing (BBC).
+        </li>
+        <li>
+          <strong>Kennedy Secondary School</strong><br />
+          Completed A-Level (Form Six) studies and served as a member of the <strong>Stream of Life Choir</strong>.
+        </li>
+        <li>
+          <strong>Gombe Secondary School</strong><br />
+          Completed O-Level studies (2017–2020).
+        </li>
       </ul>
     </section>
 
     <section>
       <h2>Family Background</h2>
-      <ul>
+      <ul class="info-list">
         <li><strong>Mother:</strong> Najuma Agnes</li>
         <li><strong>Late Father:</strong> The late Hamza Kalema, former chairperson of Nakivubo Park Yard Market</li>
         <li><strong>Current Father:</strong> Kimbugwe Umar</li>
         <li><strong>Father:</strong> Kalema Eriya</li>
-        <li><strong>Siblings:</strong> Kalema Shatra, Kalema Haidan, Kisekka Shafik, Nassolo Shatra, Kimbugwe Faiswal, Shanita, Kimbugwe Shadya, Zarango Sharuwa, and Shamira</li>
+        <li>
+          <strong>Siblings:</strong>
+          <div class="sibling-tags">
+            <span class="sibling-tag">Kalema Shatrah Nasuuna</span>
+            <span class="sibling-tag">Kalema Haidan</span>
+            <span class="sibling-tag">Kisekka Shafik</span>
+            <span class="sibling-tag">Nassolo Shatra</span>
+            <span class="sibling-tag">Kimbugwe Faiswal</span>
+            <span class="sibling-tag">Nansamba Shanita</span>
+            <span class="sibling-tag">Kimbugwe Shadya</span>
+            <span class="sibling-tag">Zalwango Sharuwa</span>
+            <span class="sibling-tag">Nantale Shamira</span>
+            <span class="sibling-tag">Nabadda Sherinah</span>
+            <span class="sibling-tag">Nakalema Nazifah</span>
+            <span class="sibling-tag">Nakayemba Nabiira</span>
+            <span class="sibling-tag">Nakimera Mariam</span>
+            <span class="sibling-tag">Nalwadda Shakirah</span>
+          </div>
+        </li>
       </ul>
     </section>
 
     <section>
       <h2>Projects &amp; Interests</h2>
-      <ul>
-        <li><strong>KHLAEMAR RAYAN VPN:</strong> Custom VPN application project.</li>
-        <li><strong>ATM Simulator:</strong> Cloud-developed software project hosted on GitHub.</li>
-        <li><strong>Music &amp; Choir:</strong> Former member of the Stream of Life Choir at Kennedy Secondary School.</li>
-        <li><strong>Sports &amp; Fantasy Football:</strong> Manager of Fantasy Premier League club <em>Khlaemar Fc</em> and Manchester United supporter.</li>
+      <ul class="info-list">
+        <li>
+          <strong>KHLAEMAR RAYAN VPN</strong><br />
+          Custom VPN application project.
+        </li>
+        <li>
+          <strong>ATM Simulator</strong><br />
+          Cloud-developed software project hosted on GitHub.
+        </li>
+        <li>
+          <strong>Music &amp; Choir</strong><br />
+          Former member of the Stream of Life Choir at Kennedy Secondary School.
+        </li>
+        <li>
+          <strong>Sports &amp; Fantasy Football</strong><br />
+          Manager of Fantasy Premier League club <em>Khlaemar Fc</em> and Manchester United supporter.
+        </li>
       </ul>
     </section>
 
     <section>
-      <h2>Photos</h2>
+      <h2>Photo Gallery</h2>
       <div class="gallery">
         <figure>
           <img src="kalema rayan 4.jpg" alt="Kalema Rayan Mawanda close-up portrait" loading="lazy" />
@@ -226,7 +398,7 @@
     </section>
 
     <footer>
-      &copy; 2026 Kalema Rayan Mawanda
+      &copy; 2026 Kalema Rayan Mawanda &bull; Official Profile
     </footer>
   </main>
 </body>
